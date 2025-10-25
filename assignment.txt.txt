@@ -1,0 +1,1 @@
+This is my first GitHub assignment. I'm learning how to manage repositories and commit changes.
